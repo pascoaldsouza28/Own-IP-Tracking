@@ -1,0 +1,9 @@
+.env
+ip_state.json
+ip_monitor_log.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
